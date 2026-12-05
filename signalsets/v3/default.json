@@ -48,7 +48,7 @@
   "signals": [
     {"id": "AVENGER_AC_HIGH_SIDE_P", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "bars" }, "name": "Air conditioning high side pressure"}
   ]},
-{ "hdr": "6A6", "rax": "686", "fcm1": true, "dbg": true, "cmd": {"22": "D407"}, "freq": 0.25,
+{ "hdr": "6A6", "rax": "686", "fcm1": true, "cmd": {"22": "D407"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ACCEL_PEDAL_POS", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "Accelerator pedal position"}
   ]},
@@ -56,15 +56,15 @@
   "signals": [
     {"id": "AVENGER_ELEC_MACHINE_TQ_REDUCTION", "path": "Engine", "fmt": { "len": 16, "max": 2047, "min": -2048, "div": 16, "sign": true, "unit": "newtonMeters" }, "name": "Electric machine torque reduction"}
   ]},
-{ "hdr": "6A6", "rax": "686", "fcm1": true, "dbg": true, "cmd": {"22": "DCB6"}, "freq": 0.25,
+{ "hdr": "6A6", "rax": "686", "fcm1": true, "cmd": {"22": "DCB6"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ELEC_MACHINE_TQ", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "Electric machine torque"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "din": "C0", "dbg": true, "cmd": {"22": "D400"}, "freq": 0.25,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "din": "C0", "cmd": {"22": "D400"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_RPM", "path": "Movement", "fmt": { "len": 16, "max": 65535, "unit": "rpm" }, "name": "Engine RPM", "suggestedMetric": "engineSpeed"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D402"}, "freq": 0.25,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D402"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_VSS_6A8", "path": "Movement", "fmt": { "len": 16, "max": 511, "div": 128, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
@@ -72,27 +72,27 @@
   "signals": [
     {"id": "AVENGER_CLU_PEDAL", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Clutch pedal"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D405"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D405"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ACCEL_PEDAL_SIG_1_V", "path": "Battery", "fmt": { "len": 16, "max": 6.55, "min": -6.55, "div": 5000.0001263106, "sign": true, "unit": "volts" }, "name": "Accelerator pedal signal 1 voltage"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D406"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D406"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ACCEL_PEDAL_SIG_2_V", "path": "Battery", "fmt": { "len": 16, "max": 6.55, "min": -6.55, "div": 5000.0001263106, "sign": true, "unit": "volts" }, "name": "Accelerator pedal signal 2 voltage"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D407"}, "freq": 0.25,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D407"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ACCEL_PEDAL_POS_RECALCULATED", "path": "Movement", "fmt": { "len": 16, "max": 511, "div": 128, "unit": "percent" }, "name": "Accelerator pedal position, recalculated"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D409"}, "freq": 0.25,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D409"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_CALC_GEAR_GEARBOX", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Calculated gear in gearbox"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D40A"}, "freq": 5,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D40A"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ECT_CORRECTED", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "celsius" }, "name": "Coolant temperature, corrected"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D40D"}, "freq": 5,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D40D"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ECT_TGT", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "celsius" }, "name": "Coolant temperature target"}
   ]},
@@ -100,15 +100,15 @@
   "signals": [
     {"id": "AVENGER_BOOST_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 3003, "min": -3549, "div": 10, "add": -273.1400146484, "sign": true, "unit": "celsius" }, "name": "Boost air temperature"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D412"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D412"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_STAT_INTERNAL_IGN", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Status of internal ignition motor"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D414"}, "freq": 5,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D414"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_AAT_6A8", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "celsius" }, "name": "Outside air temperature"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D415"}, "freq": 5,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D415"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ECT_6A8", "path": "Engine", "fmt": { "len": 16, "max": 3003, "min": -3549, "div": 10, "add": -273.1400146484, "sign": true, "unit": "celsius" }, "name": "Coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
   ]},
@@ -120,19 +120,19 @@
   "signals": [
     {"id": "AVENGER_AUXILIARY_HEATER_2", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Auxiliary heater 2 control"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D418"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D418"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_CAM_CRANK_POS", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Camshaft/crankshaft position synchronization"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D41A"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D41A"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_START_PERMISSION", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Start permission from gearbox computer"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D41C"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D41C"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_AC_COMP_CURRENT", "path": "Engine", "fmt": { "len": 8, "max": 6375, "mul": 25, "unit": "scalar" }, "name": "Air conditioning compressor current"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D41E"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D41E"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ENG_OIL_LEVEL_SENS_V", "path": "Battery", "fmt": { "len": 16, "max": 6553, "min": -6553, "div": 5, "sign": true, "unit": "millivolts" }, "name": "Engine oil level sensor voltage"}
   ]},
@@ -140,23 +140,23 @@
   "signals": [
     {"id": "AVENGER_FUEL_P", "path": "Fuel", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 999.9999525026, "sign": true, "unit": "bars" }, "name": "Fuel pressure"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D421"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D421"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_AC_P", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "bars" }, "name": "Air conditioning pressure"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D422"}, "freq": 5,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D422"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ENG_CTRL_COMPUTER_V", "path": "Battery", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100.0000022352, "sign": true, "unit": "volts" }, "name": "Engine control computer supply voltage", "suggestedMetric": "starterBatteryVoltage"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D423"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D423"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_5V_POWER_SUP_ST_1", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "5V power supply state number 1"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D424"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D424"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_5V_POWER_SUP_ST_2", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "5V power supply state number 2"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D425"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D425"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_5V_POWER_SUP_ST_3", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "5V power supply state number 3"}
   ]},
@@ -164,7 +164,7 @@
   "signals": [
     {"id": "AVENGER_5V_POWER_SUP_ST_4", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "5V power supply state number 4"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D429"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D429"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_OIL_P", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "bars" }, "name": "Oil pressure"}
   ]},
@@ -172,11 +172,11 @@
   "signals": [
     {"id": "AVENGER_FUEL_T", "path": "Fuel", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273.14, "unit": "celsius" }, "name": "Fuel temperature"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D42F"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D42F"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_GMV_ELEC_COOLING_FAN", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Electric cooling fan control"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D435"}, "freq": 5,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D435"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_COMPUTER_T", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "celsius" }, "name": "Computer temperature"}
   ]},
@@ -184,7 +184,7 @@
   "signals": [
     {"id": "AVENGER_NEUTRAL_POS_SENS", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Neutral position sensor status"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "din": "C0", "dbg": true, "cmd": {"22": "D43B"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "din": "C0", "cmd": {"22": "D43B"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_OIL_P_REGULATION", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "percent" }, "name": "Oil pressure regulation control"}
   ]},
@@ -220,23 +220,23 @@
   "signals": [
     {"id": "AVENGER_AIR_METERING_VLV", "path": "Engine", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100.0000022352, "sign": true, "unit": "percent" }, "name": "Air metering valve duty cycle"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D462"}, "freq": 0.25,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D462"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_CRANK_SPD", "path": "Movement", "fmt": { "len": 16, "max": 32767, "div": 2, "unit": "rpm" }, "name": "Crankshaft speed"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D463"}, "freq": 0.25,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D463"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_BRAKE_SYSTEM_BACKUP", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Brake system backup contactor status"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "din": "C0", "dbg": true, "cmd": {"22": "D464"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "din": "C0", "cmd": {"22": "D464"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_OIL_P_REFERENCE", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "bars" }, "name": "Oil pressure reference value"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D465"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D465"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ATMOSPHERIC_P", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Atmospheric pressure"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D467"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D467"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_SERVICE_BAT_CHG_STAT", "path": "Battery", "fmt": { "len": 16, "max": 4095, "div": 16, "unit": "percent" }, "name": "Service battery charge status"}
   ]},
@@ -244,23 +244,23 @@
   "signals": [
     {"id": "AVENGER_CLU_PEDAL_POS", "path": "Transmission", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "percent" }, "name": "Clutch pedal position value"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D472"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D472"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_LOW_P_FUEL_PMP", "path": "Fuel", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100.0000022352, "sign": true, "unit": "percent" }, "name": "Low pressure fuel pump actuator duty cycle"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D474"}, "freq": 0.25,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D474"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ABS_EKS_PROCESS_ADJ", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Anti-lock brake or stability control regulating"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D475"}, "freq": 0.25,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D475"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_CRUISE_CTRL_SET_SPD", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Cruise control set speed"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D476"}, "freq": 0.25,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D476"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_VSS_LIMITER_SET_SPD", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed limiter set speed"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D477"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D477"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ENG_STOP_TIME", "path": "Engine", "fmt": { "len": 32, "max": 4294967295, "unit": "seconds" }, "name": "Engine stop time"}
   ]},
@@ -272,7 +272,7 @@
   "signals": [
     {"id": "AVENGER_TURBOCHARGER_TGT_POS", "path": "Battery", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100.0000022352, "sign": true, "unit": "percent" }, "name": "Turbocharger, target position"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D47D"}, "freq": 5,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D47D"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_OIL_T", "path": "Engine", "fmt": { "len": 16, "max": 3003, "min": -3549, "div": 10, "add": -273.1400146484, "sign": true, "unit": "celsius" }, "name": "Oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
@@ -284,7 +284,7 @@
   "signals": [
     {"id": "AVENGER_TURBOCHARGER_CTRL", "path": "Battery", "fmt": { "len": 16, "max": 127, "min": -128, "div": 256, "sign": true, "unit": "percent" }, "name": "Turbocharger control duty cycle"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D48C"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D48C"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_TURBOCHARGER_FIRST", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Turbocharger first electronic boost"}
   ]},
@@ -292,19 +292,19 @@
   "signals": [
     {"id": "AVENGER_AIR_FLOW_TGT", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "unknown" }, "name": "Air flow target"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D491"}, "freq": 0.25,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D491"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ACCEL_PEDAL_POS_1", "path": "Movement", "fmt": { "len": 16, "max": 399, "min": -399, "div": 81.92000625, "sign": true, "unit": "percent" }, "name": "Accelerator pedal position, track 1"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D492"}, "freq": 0.25,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D492"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ACCEL_PEDAL_POS_2", "path": "Movement", "fmt": { "len": 16, "max": 399, "min": -399, "div": 81.92000625, "sign": true, "unit": "percent" }, "name": "Accelerator pedal position, track 2"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D496"}, "freq": 5,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D496"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_SERVICE_BAT_T_6A8", "path": "Battery", "fmt": { "len": 16, "max": 16383, "min": -16384, "div": 2, "sign": true, "unit": "celsius" }, "name": "Service battery temperature"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D497"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D497"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_BAT_CURRENT", "path": "Battery", "fmt": { "len": 32, "max": 2097151, "min": -2097152, "div": 1024, "sign": true, "unit": "amps" }, "name": "Battery current"}
   ]},
@@ -312,15 +312,15 @@
   "signals": [
     {"id": "AVENGER_MAX_CLU_TRAVEL", "path": "Transmission", "fmt": { "len": 16, "max": 4095, "div": 16, "unit": "percent" }, "name": "Maximum clutch travel during gear shift"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D499"}, "freq": 0.25,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D499"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_CRANK_SPD_DETERMINED", "path": "Movement", "fmt": { "len": 16, "max": 16383, "min": -16384, "div": 2, "sign": true, "unit": "rpm" }, "name": "Crankshaft speed determined by camshaft sensor"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D49C"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D49C"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ODO_6A8", "path": "Engine", "fmt": { "len": 32, "max": 4294967295, "unit": "kilometers" }, "name": "Total mileage", "suggestedMetric": "odometer"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D4A0"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D4A0"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_CONTROLLED_AIR_SUP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Controlled air supply module"}
   ]},
@@ -328,15 +328,15 @@
   "signals": [
     {"id": "AVENGER_ALTERNATOR_LOAD", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "Alternator load value"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D4AA"}, "freq": 0.25,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D4AA"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_SET_SPD_ELEC_COOLING", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "Set speed of electric cooling fan"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D4AF"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D4AF"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_AC", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Air conditioning"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D4B0"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D4B0"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_CRUISE_CTRL_RW_STAT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Cruise control, RW status"}
   ]},
@@ -344,7 +344,7 @@
   "signals": [
     {"id": "AVENGER_POWERTRAIN_COND", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Powertrain condition"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D4C0"}, "freq": 0.25,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D4C0"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_VSS_LIMITER_STAT_LW", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Vehicle speed limiter status, LW"}
   ]},
@@ -352,11 +352,11 @@
   "signals": [
     {"id": "AVENGER_STARTER_ENGAGEMENT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Starter engagement status"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D4CA"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D4CA"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_DATE", "path": "Engine", "fmt": { "len": 32, "max": 429496729, "div": 10, "unit": "seconds" }, "name": "Date"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D4D2"}, "freq": 0.25,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D4D2"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_INDICATED_ENG_TQ", "path": "Engine", "fmt": { "len": 16, "max": 4095, "div": 16, "unit": "newtonMeters" }, "name": "Indicated engine torque"}
   ]},
@@ -368,39 +368,39 @@
   "signals": [
     {"id": "AVENGER_CNT_NUM_RE", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Computer restarts since memory erase"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D4D9"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D4D9"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_TURBOCHARGER_P_MEAS", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Turbocharger pressure measured"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D4E2"}, "freq": 0.25,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D4E2"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ESTIMATED_TQ", "path": "Engine", "fmt": { "len": 16, "max": 4095, "div": 16, "unit": "newtonMeters" }, "name": "Estimated torque of internal friction of the engine"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D4E3"}, "freq": 0.25,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D4E3"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_TQ_CORRESPONDING", "path": "Engine", "fmt": { "len": 16, "max": 2047, "min": -2048, "div": 16, "sign": true, "unit": "newtonMeters" }, "name": "Torque corresponding to driver requirement"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D4E4"}, "freq": 3600,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D4E4"}, "freq": 3600, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_CNT_OCCURRENCE", "path": "Tires", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Counter of occurrence of enhanced resonance of the twin flywheel of the engine"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D4E5"}, "freq": 3600,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D4E5"}, "freq": 3600, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_CNT_OCCURRENCE_RESONANCE", "path": "Tires", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Counter of occurrence of resonance of the twin flywheel of the engine"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D4EA"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D4EA"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_TURBOCHARGER_POS", "path": "Battery", "fmt": { "len": 16, "max": 655, "div": 100.0000022352, "unit": "percent" }, "name": "Turbocharger position information"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D4EB"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D4EB"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_MOVEMENT_CONTROLLED", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Movement of controlled air supply module"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D4EC"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D4EC"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_APPROXIMATE_POS", "path": "Battery", "fmt": { "len": 16, "max": 511, "div": 128, "unit": "percent" }, "name": "Approximate position of turbocharger actuator"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D4ED"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D4ED"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_LOW_P_FUEL_PMP_STAT", "path": "Fuel", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Low pressure fuel pump status"}
   ]},
@@ -507,7 +507,7 @@
   "signals": [
     {"id": "AVENGER_AIR_T_AIR_FLOW_METER", "path": "Engine", "fmt": { "len": 16, "max": 3003, "min": -3549, "div": 10, "add": -273.1400146484, "sign": true, "unit": "celsius" }, "name": "Air temperature by air flow meter"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D54F"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D54F"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_AIR_METERING_VLV_POS", "path": "Engine", "fmt": { "len": 16, "blsb": true, "max": 327, "min": -327, "div": 100.0000022352, "sign": true, "unit": "percent" }, "name": "Air metering valve position"}
   ]},
@@ -571,7 +571,7 @@
   "signals": [
     {"id": "AVENGER_INJ_ANG_HIGH_P_FUEL", "path": "Fuel", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "scalar" }, "name": "Injection angle of the high-pressure fuel pump"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D700"}, "freq": 0.25,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D700"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_VACUUM_PRESENT_BRAKE", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Vacuum present in the brake system"}
   ]},
@@ -579,15 +579,15 @@
   "signals": [
     {"id": "AVENGER_AUTOMATIC_STOP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Automatic stop allowed by body control module"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D704"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D704"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_AUTOMATIC_STOP_ALLOWED", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Automatic stop allowed by gearbox computer"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D705"}, "freq": 0.25,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D705"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_AUTOMATIC_STOP_ALLOWED_POWER_STEER", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Automatic stop allowed by power steering computer"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D706"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D706"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_STOP_ALLOWED_ESP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Stop allowed by ESP computer"}
   ]},
@@ -595,7 +595,7 @@
   "signals": [
     {"id": "AVENGER_STOP_PERMITTED", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Stop permitted by suspension computer"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D709"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D709"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_AUTOMATIC_RESTART", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Automatic restart request from engine management computer"}
   ]},
@@ -603,7 +603,7 @@
   "signals": [
     {"id": "AVENGER_AUTOMATIC_RESTART_REQ_BSI", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Automatic restart request from body control module"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D70B"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D70B"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_AUTOMATIC_RESTART_REQ", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Automatic restart request from transmission computer"}
   ]},
@@ -611,7 +611,7 @@
   "signals": [
     {"id": "AVENGER_RESTART_REQ_SENT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Restart request sent by power steering computer"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D70D"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D70D"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ENG_RESTART_REQ_SENT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine restart request sent by ESP computer"}
   ]},
@@ -663,7 +663,7 @@
   "signals": [
     {"id": "AVENGER_STAT_ENERGY", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "Status of the energy accumulator"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D723"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D723"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_DRIVER_PRESENCE", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Driver presence"}
   ]},
@@ -671,7 +671,7 @@
   "signals": [
     {"id": "AVENGER_ECO_MODE_OFF_ST", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Economy mode off state"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D725"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D725"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_STOP_START_FUNCTION", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Stop and start function state"}
   ]},
@@ -715,15 +715,15 @@
   "signals": [
     {"id": "AVENGER_SET_V_ENERGY_STORAGE", "path": "Battery", "fmt": { "len": 8, "max": 7.96, "div": 32, "unit": "volts" }, "name": "Set voltage of energy storage"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D73B"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D73B"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_VACUUM_CIRCUIT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Vacuum circuit vacuum"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D741"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D741"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_SERVICE_BAT_WEAR", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Service battery wear condition"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D742"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D742"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_SERVICE_BAT_CHG_ST", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Service battery charge state"}
   ]},
@@ -779,7 +779,7 @@
   "signals": [
     {"id": "AVENGER_RETURN_ENG_START", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Return to engine start and restart control by starter"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D766"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D766"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_SET_V_STORAGE_BAT", "path": "Battery", "fmt": { "len": 16, "max": 511, "div": 128, "unit": "volts" }, "name": "Set voltage of storage battery charging"}
   ]},
@@ -799,17 +799,17 @@
   "signals": [
     {"id": "AVENGER_EXPECTED_GEN", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Expected generator supplier identifier of the reversible generator"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D78A"}, "freq": 5,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D78A"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_SERVICE_BAT_V", "path": "Battery", "fmt": { "len": 16, "max": 511, "div": 128, "unit": "volts" }, "name": "Service battery voltage", "suggestedMetric": "starterBatteryVoltage"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "DADC"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "DADC"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ENG_CTRL_MODULE_STAT", "path": "Engine", "fmt": {           "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine control module status"},
     {"id": "AVENGER_IMMOBILIZER_CODE",     "path": "Engine", "fmt": {"bix": 8,  "len": 8, "max": 255, "unit": "scalar" }, "name": "Immobilizer code programming status"},
     {"id": "AVENGER_PROBLEMS_DETECTED",    "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 255, "unit": "scalar" }, "name": "Problems detected while transmitting unlock code"}
   ]},
-{ "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "DADD"}, "freq": 1,
+{ "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "DADD"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_LOCK_STAT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Lock status"}
   ]},
@@ -838,11 +838,11 @@
   "signals": [
     {"id": "AVENGER_ENG_RESTART_CNT", "path": "Engine", "fmt": { "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Engine restart counter"}
   ]},
-{ "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "D500"}, "freq": 0.25,
+{ "hdr": "6A9", "rax": "689", "fcm1": true, "cmd": {"22": "D500"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_GEAR_SHIFT_LEVER_POS_ON", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Gear shift lever position displayed on instrument panel"}
   ]},
-{ "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "D501"}, "freq": 0.25,
+{ "hdr": "6A9", "rax": "689", "fcm1": true, "cmd": {"22": "D501"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ENGAGED_GEAR_6A9", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engaged gear"}
   ]},
@@ -882,7 +882,7 @@
   "signals": [
     {"id": "AVENGER_AUTOMATIC_TRANS", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Automatic transmission overheat indicator request"}
   ]},
-{ "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "D511"}, "freq": 1,
+{ "hdr": "6A9", "rax": "689", "fcm1": true, "cmd": {"22": "D511"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_REQ_TURN_ON_ENG", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Request to turn on the engine diagnostic indicator"}
   ]},
@@ -934,27 +934,27 @@
   "signals": [
     {"id": "AVENGER_AVG_SPD_FRONT_WHEELS", "path": "Tires", "fmt": { "len": 16, "max": 655, "div": 100.0000022352, "unit": "kilometersPerHour" }, "name": "Average speed front wheels"}
   ]},
-{ "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "D550"}, "freq": 5,
+{ "hdr": "6A9", "rax": "689", "fcm1": true, "cmd": {"22": "D550"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_AUTOMATIC_ATF_T", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Automatic transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
-{ "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "D551"}, "freq": 5,
+{ "hdr": "6A9", "rax": "689", "fcm1": true, "cmd": {"22": "D551"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_COMPUTER_POWER_SUP_V", "path": "Battery", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Computer power supply voltage"}
   ]},
-{ "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "D552"}, "freq": 5,
+{ "hdr": "6A9", "rax": "689", "fcm1": true, "cmd": {"22": "D552"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_AAT_6A9", "path": "Engine", "fmt": { "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Ambient air temperature"}
   ]},
-{ "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "D553"}, "freq": 1,
+{ "hdr": "6A9", "rax": "689", "fcm1": true, "cmd": {"22": "D553"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ENG_OP_MODE", "path": "Engine", "fmt": { "len": 16, "max": 8191, "div": 8, "unit": "rpm" }, "name": "Engine operating mode"}
   ]},
-{ "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "D554"}, "freq": 0.25,
+{ "hdr": "6A9", "rax": "689", "fcm1": true, "cmd": {"22": "D554"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_REAL_ENG_TQ", "path": "Engine", "fmt": { "len": 8, "max": 410, "min": -100, "mul": 2, "add": -100, "unit": "newtonMeters" }, "name": "Real engine torque"}
   ]},
-{ "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "D555"}, "freq": 5,
+{ "hdr": "6A9", "rax": "689", "fcm1": true, "cmd": {"22": "D555"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ECT_6A9", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine coolant temperature"}
   ]},
@@ -1094,7 +1094,7 @@
   "signals": [
     {"id": "AVENGER_MEAS_CURRENT_P_P", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Measured current of the electromagnetic valve for regulating the pressure in the oil pressure accumulator control system, AMN8 gearbox"}
   ]},
-{ "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "D650"}, "freq": 1,
+{ "hdr": "6A9", "rax": "689", "fcm1": true, "cmd": {"22": "D650"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_AUTOMATIC_TRANS_INPUT_SHFT", "path": "Transmission", "fmt": { "len": 16, "max": 131070, "mul": 2, "unit": "rpm" }, "name": "Automatic transmission input shaft mode, measured"}
   ]},
@@ -1150,15 +1150,15 @@
   "signals": [
     {"id": "AVENGER_STAT_COMMANDS", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "STATUS COMMANDS REGULATION OR LIMITATION SPEED"}
   ]},
-{ "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "D705"}, "freq": 1,
+{ "hdr": "6A9", "rax": "689", "fcm1": true, "cmd": {"22": "D705"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_REMOTE_WAKE_UP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Remote wake-up circuit status"}
   ]},
-{ "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "D708"}, "freq": 1,
+{ "hdr": "6A9", "rax": "689", "fcm1": true, "cmd": {"22": "D708"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_REMOTE_WAKE_UP_ST", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Remote wake-up state"}
   ]},
-{ "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "D709"}, "freq": 1,
+{ "hdr": "6A9", "rax": "689", "fcm1": true, "cmd": {"22": "D709"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ICE_ST", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Combustion engine state"}
   ]},
@@ -1170,7 +1170,7 @@
   "signals": [
     {"id": "AVENGER_BRAKE_CIRCUIT_P", "path": "Control", "fmt": { "len": 16, "max": 6498, "min": -55, "div": 10, "add": -55, "unit": "bars" }, "name": "Brake circuit pressure"}
   ]},
-{ "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "D711"}, "freq": 0.25,
+{ "hdr": "6A9", "rax": "689", "fcm1": true, "cmd": {"22": "D711"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_VSS_6A9_6A9", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
@@ -1292,25 +1292,25 @@
   "signals": [
     {"id": "AVENGER_NUM_ENGAGEMENTS_P_P", "path": "Transmission", "fmt": { "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Number of engagements of the electromagnetic valve for regulating the pressure in the oil pressure accumulator control system, AMN8 gearbox"}
   ]},
-{ "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "D801"}, "freq": 1,
+{ "hdr": "6A9", "rax": "689", "fcm1": true, "cmd": {"22": "D801"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_VEH_HOUR_METER", "path": "Engine", "fmt": { "len": 32, "max": 429496729, "div": 10, "unit": "seconds" }, "name": "Vehicle hour meter"}
   ]},
-{ "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "D802"}, "freq": 30,
+{ "hdr": "6A9", "rax": "689", "fcm1": true, "cmd": {"22": "D802"}, "freq": 30, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ODO_6A9", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
-{ "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "DADC"}, "freq": 1,
+{ "hdr": "6A9", "rax": "689", "fcm1": true, "cmd": {"22": "DADC"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ST_LOCK_UNLOCK_CTRL",     "path": "Engine", "fmt": {           "len": 8, "max": 255, "unit": "scalar" }, "name": "State lock/unlock control unit"},
     {"id": "AVENGER_ANTI_START",              "path": "Engine", "fmt": {"bix": 8,  "len": 8, "max": 255, "unit": "scalar" }, "name": "ANTI START PROGRAMMING STATUS"},
     {"id": "AVENGER_PROBLEMS_DETECTED_WHILE", "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 255, "unit": "scalar" }, "name": "Problems detected while transmitting unlock code"}
   ]},
-{ "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "DADD"}, "freq": 1,
+{ "hdr": "6A9", "rax": "689", "fcm1": true, "cmd": {"22": "DADD"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_COMPUTER_LOCK", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Computer lock"}
   ]},
-{ "hdr": "6B4", "rax": "694", "fcm1": true, "dbg": true, "cmd": {"22": "D407"}, "freq": 0.25,
+{ "hdr": "6B4", "rax": "694", "fcm1": true, "cmd": {"22": "D407"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_ACCEL_PEDAL_POS_6B4", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "Accelerator pedal position"}
   ]},
@@ -1481,11 +1481,11 @@
   "signals": [
     {"id": "AVENGER_VSS_6B4", "path": "Movement", "fmt": { "len": 32, "max": 4194368, "mul": 64, "div": 65535, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
-{ "hdr": "6B4", "rax": "694", "fcm1": true, "dbg": true, "cmd": {"22": "D810"}, "freq": 1,
+{ "hdr": "6B4", "rax": "694", "fcm1": true, "cmd": {"22": "D810"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_HVBAT_SOC_RAW", "path": "Battery", "fmt": { "len": 16, "max": 100, "div": 512, "unit": "percent" }, "name": "High voltage battery charge", "suggestedMetric": "stateOfCharge"}
   ]},
-{ "hdr": "6B4", "rax": "694", "fcm1": true, "dbg": true, "cmd": {"22": "D815"}, "freq": 1,
+{ "hdr": "6B4", "rax": "694", "fcm1": true, "cmd": {"22": "D815"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_HVBAT_VOLT", "path": "Battery", "fmt": { "len": 16, "max": 4095, "div": 16, "unit": "volts" }, "name": "High voltage battery voltage"}
   ]},
@@ -1493,7 +1493,7 @@
   "signals": [
     {"id": "AVENGER_BAT_DC_CURRENT", "path": "Battery", "fmt": { "len": 32, "max": 67107663, "min": -1200, "div": 64, "add": -1200, "unit": "amps" }, "name": "Battery DC current"}
   ]},
-{ "hdr": "6B4", "rax": "694", "fcm1": true, "dbg": true, "cmd": {"22": "D817"}, "freq": 5,
+{ "hdr": "6B4", "rax": "694", "fcm1": true, "cmd": {"22": "D817"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_BAT_MAX_UNIT_T", "path": "Battery", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Battery max unit temperature"}
   ]},
@@ -1509,7 +1509,7 @@
   "signals": [
     {"id": "AVENGER_HVBAT_KWH", "path": "Battery", "fmt": { "len": 16, "max": 1023, "div": 64, "unit": "kilowattHours" }, "name": "HV battery energy", "description": "Energy stored in the high voltage battery"}
   ]},
-{ "hdr": "6B4", "rax": "694", "fcm1": true, "dbg": true, "cmd": {"22": "D86F"}, "freq": 1,
+{ "hdr": "6B4", "rax": "694", "fcm1": true, "cmd": {"22": "D86F"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_HVBAT_MIN_VOLT", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "millivolts" }, "name": "High voltage minimum voltage"}
   ]},
@@ -1533,15 +1533,15 @@
   "signals": [
     {"id": "AVENGER_MAX_POWER_BAT_CAN_PROVIDE_30", "path": "Battery", "fmt": { "len": 32, "max": 33551784, "min": -500, "mul": 1953, "div": 250000, "add": -500, "unit": "kilowatts" }, "name": "Maximum power the battery can provide for 30 seconds"}
   ]},
-{ "hdr": "6B4", "rax": "694", "fcm1": true, "dbg": true, "cmd": {"22": "D877"}, "freq": 5,
+{ "hdr": "6B4", "rax": "694", "fcm1": true, "cmd": {"22": "D877"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_BAT_AVG_T", "path": "Battery", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Battery average temperature"}
   ]},
-{ "hdr": "6B4", "rax": "694", "fcm1": true, "dbg": true, "cmd": {"22": "D878"}, "freq": 5,
+{ "hdr": "6B4", "rax": "694", "fcm1": true, "cmd": {"22": "D878"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_T_DIFF_HOTEST", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "celsius" }, "name": "Temperature difference between the hottest and the coolest cells"}
   ]},
-{ "hdr": "6B4", "rax": "694", "fcm1": true, "dbg": true, "cmd": {"22": "D87D"}, "freq": 5,
+{ "hdr": "6B4", "rax": "694", "fcm1": true, "cmd": {"22": "D87D"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "AVENGER_BAT_MIN_UNIT_T", "path": "Battery", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Battery min unit temperature"}
   ]}

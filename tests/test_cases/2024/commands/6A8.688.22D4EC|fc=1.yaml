@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D4EC|fc=1
+test_cases:
+- expected_values:
+    AVENGER_APPROXIMATE_POS: 7.76562
+  response: 6880562D4EC03E2

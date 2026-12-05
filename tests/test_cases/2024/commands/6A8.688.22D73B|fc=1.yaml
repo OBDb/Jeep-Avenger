@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D73B|fc=1
+test_cases:
+- expected_values:
+    AVENGER_VACUUM_CIRCUIT: 745
+  response: 6880562D73B02E9

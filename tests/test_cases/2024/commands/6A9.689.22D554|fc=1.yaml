@@ -1,0 +1,5 @@
+command_id: 6A9.689.22D554|fc=1
+test_cases:
+- expected_values:
+    AVENGER_REAL_ENG_TQ: -86
+  response: 6890562D55407D0

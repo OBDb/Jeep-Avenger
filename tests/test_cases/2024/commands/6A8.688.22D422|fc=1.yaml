@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D422|fc=1
+test_cases:
+- expected_values:
+    AVENGER_ENG_CTRL_COMPUTER_V: 11.82
+  response: 6880562D422049E

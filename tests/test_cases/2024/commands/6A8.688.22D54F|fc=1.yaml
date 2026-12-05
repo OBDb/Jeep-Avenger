@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D54F|fc=1
+test_cases:
+- expected_values:
+    AVENGER_AIR_METERING_VLV_POS: 84.52
+  response: 6880562D54F0421

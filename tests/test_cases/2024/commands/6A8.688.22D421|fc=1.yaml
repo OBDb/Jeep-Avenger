@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D421|fc=1
+test_cases:
+- expected_values:
+    AVENGER_AC_P: 1.836
+  response: 6880562D421072C
