@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D4CA|fc=1
+test_cases:
+- expected_values:
+    AVENGER_DATE: 20655870.4
+  response: 6880762D4CA0C4FD5F0

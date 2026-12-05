@@ -1,0 +1,5 @@
+command_id: 6A9.689.22D802|fc=1
+test_cases:
+- expected_values:
+    AVENGER_ODO_6A9: 24383
+  response: 6890662D802005F3F

@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D477|fc=1
+test_cases:
+- expected_values:
+    AVENGER_ENG_STOP_TIME: 232
+  response: 6880762D477000000E8

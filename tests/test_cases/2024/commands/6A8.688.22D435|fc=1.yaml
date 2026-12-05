@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D435|fc=1
+test_cases:
+- expected_values:
+    AVENGER_COMPUTER_T: 19
+  response: 6880562D4350013

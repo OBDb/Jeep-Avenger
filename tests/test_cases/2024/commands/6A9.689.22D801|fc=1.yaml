@@ -1,0 +1,5 @@
+command_id: 6A9.689.22D801|fc=1
+test_cases:
+- expected_values:
+    AVENGER_VEH_HOUR_METER: 20655887.9
+  response: 6890762D8010C4FD69F

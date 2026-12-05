@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D429|fc=1
+test_cases:
+- expected_values:
+    AVENGER_OIL_P: 0.991
+  response: 6880562D42903DF

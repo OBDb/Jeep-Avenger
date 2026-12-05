@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D4EB|fc=1
+test_cases:
+- expected_values:
+    AVENGER_MOVEMENT_CONTROLLED: 1
+  response: 6880462D4EB01

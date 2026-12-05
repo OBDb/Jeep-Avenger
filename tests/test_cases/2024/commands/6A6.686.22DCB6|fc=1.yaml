@@ -1,0 +1,5 @@
+command_id: 6A6.686.22DCB6|fc=1
+test_cases:
+- expected_values:
+    AVENGER_ELEC_MACHINE_TQ: 200
+  response: 6860562DCB607D0
