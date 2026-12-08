@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     AVENGER_ECT_6A8: 44.15999
   response: 6880562D4150C65
+- expected_values:
+    AVENGER_ECT_6A8: 71.45999
+  response: 6880562D4150D76
+- expected_values:
+    AVENGER_ECT_6A8: 76.55999
+  response: 6880562D4150DA9
