@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     AVENGER_OIL_T: -257.34001
   response: 6880562D47D009E
+- expected_values:
+    AVENGER_OIL_T: -246.84001
+  response: 6880562D47D0107

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     AVENGER_ODO_6A8: 24383
   response: 6880762D49C00005F3F
+- expected_values:
+    AVENGER_ODO_6A8: 24960
+  response: 6880762D49C00006180
