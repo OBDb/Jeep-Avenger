@@ -7,5 +7,5 @@ test_cases:
     AVENGER_ECT_6A8: 71.45999
   response: 6880562D4150D76
 - expected_values:
-    AVENGER_ECT_6A8: 76.55999
-  response: 6880562D4150DA9
+    AVENGER_ECT_6A8: 81.45999
+  response: 6880562D4150DDA
