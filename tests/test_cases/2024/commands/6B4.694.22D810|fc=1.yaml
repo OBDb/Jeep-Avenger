@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     AVENGER_HVBAT_SOC_RAW: 1.31445
   response: 6940562D81002A1
+- expected_values:
+    AVENGER_HVBAT_SOC_RAW: 1.36523
+  response: 6940562D81002BB

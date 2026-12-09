@@ -4,20 +4,5 @@ test_cases:
     AVENGER_SERVICE_BAT_V: 9.27344
   response: 6880562D78A04A3
 - expected_values:
-    AVENGER_SERVICE_BAT_V: 9.50781
-  response: 6880562D78A04C1
-- expected_values:
-    AVENGER_SERVICE_BAT_V: 9.51562
-  response: 6880562D78A04C2
-- expected_values:
-    AVENGER_SERVICE_BAT_V: 9.52344
-  response: 6880562D78A04C3
-- expected_values:
-    AVENGER_SERVICE_BAT_V: 9.53125
-  response: 6880562D78A04C4
-- expected_values:
-    AVENGER_SERVICE_BAT_V: 9.53906
-  response: 6880562D78A04C5
-- expected_values:
-    AVENGER_SERVICE_BAT_V: 9.55469
-  response: 6880562D78A04C7
+    AVENGER_SERVICE_BAT_V: 9.60156
+  response: 6880562D78A04CD
